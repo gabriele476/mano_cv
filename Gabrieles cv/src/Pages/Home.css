@@ -1,0 +1,49 @@
+.home {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 40px;
+    padding: 60px;
+    max-width: 1000px;
+    margin: 50px auto;
+    background-color: white;
+    border-radius: 25px;
+    box-shadow: 0 10px 25px rgba(255, 102, 163, 0.15);
+  }
+  
+
+  .home-text h1 {
+    font-size: 48px;
+    color: var(--pink-main);
+    margin-bottom: 10px;
+  }
+  
+  .home-text p {
+    color: var(--text-dark);
+    margin: 20px 0;
+    font-size: 18px;
+  }
+  
+
+  .home button {
+    padding: 12px 25px;
+    border: none;
+    background-color: var(--pink-main);
+    color: white;
+    border-radius: 25px;
+    cursor: pointer;
+    transition: 0.3s;
+  }
+  
+  .home button:hover {
+    background-color: var(--pink-dark);
+    transform: scale(1.05);
+  }
+  
+  .home img {
+    border-radius: 20px;
+    max-width: 250px;
+    box-shadow: 0 10px 25px rgba(255, 102, 163, 0.25);
+    object-fit: cover;
+    
+  }
